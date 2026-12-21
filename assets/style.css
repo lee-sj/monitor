@@ -98,6 +98,7 @@ body {
 .timeline span.up, .timeline span.ok { background: var(--up); }
 .timeline span.cold { background: var(--cold); }
 .timeline span.down, .timeline span.stalled { background: var(--down); }
+.timeline-axis { display: flex; justify-content: space-between; margin-top: 4px; color: var(--muted); font-size: 0.75rem; }
 
 .table-wrap { overflow-x: auto; }
 .events { width: 100%; border-collapse: collapse; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
